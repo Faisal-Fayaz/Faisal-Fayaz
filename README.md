@@ -5,7 +5,7 @@
 |                                                     |
 |  FAISAL FAYAZ                                       |
 |  AI systems / dev tools / interactive worlds        |
-|  mode: open source                                  |
+|  open source                                        |
 |                                                     |
 +-----------------------------------------------------+
 ```
